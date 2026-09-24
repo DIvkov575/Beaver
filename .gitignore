@@ -17,7 +17,6 @@ archive.tar.gz
 
 output.log
 docs/book/
-
 # build venvs created by deploy
 examples/**/detections/venv/
 examples/**/detections/venv
